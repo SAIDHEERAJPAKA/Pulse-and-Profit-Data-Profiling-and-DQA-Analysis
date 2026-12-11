@@ -9,3 +9,4 @@ The complete data profiling report, business requirements, and quality assessmen
 - **Role:** Business Analyst
 - **Goal:** Analyze 55,000+ hospital records to identify revenue drivers, operational bottlenecks, and demographic trends.
 - **Tools Used:** Confluence (Documentation), Power BI (Dashboard - *In Progress*)
+  
