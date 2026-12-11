@@ -21,4 +21,4 @@ The complete data profiling report, business requirements, and quality assessmen
 *   🧹 **[Transformed Data (Transformed_Data.pbix)](Willaddimages)** - The cleaned, modeled dataset and dashboard (Power BI file).
 
 ## 📊 Final Dashboard
-🏥[Healthcare Dashboard](Hospital Analytics Dashboard_.png)
+![Healthcare Dashboard](Hospital Analytics Dashboard_.png)
