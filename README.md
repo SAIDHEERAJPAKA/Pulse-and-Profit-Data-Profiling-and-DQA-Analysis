@@ -7,6 +7,10 @@ The complete data profiling report, business requirements, and quality assessmen
 
 👉 **[Phase 3: Data Cleaning & Transformation Report on Confluence](https://azure2768.atlassian.net/wiki/spaces/~712020d964ab85eaf7463cad2a31cad122c8e1/pages/1015809/Data+Cleaning+Transformation)**
 
+👉 **[Phase 4: Dashboard Explanation]()**
+
+👉 **[Phase 5: Insights & Recommendations]()**
+
 ## 📊 Project Overview
 - **Role:** Business Analyst
 - **Goal:** Analyze 55,000+ hospital records to identify revenue drivers, operational bottlenecks, and demographic trends.
