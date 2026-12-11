@@ -13,6 +13,6 @@ The complete data profiling report, business requirements, and quality assessmen
 - **Tools Used:** Kaggle (Data Source), Confluence (Documentation), Power BI / Power Query (Data Cleaning & Visualization), GitHub (Version Control)
 
 ## 📂 Project Files
-*   📄 **[Raw Data (healthcare_dataset.csv)](healthcare_dataset.csv)** - The original, unedited dataset downloaded from Kaggle.
+*   📄 **[Raw Data (healthcare_dataset.csv)](https://raw.githubusercontent.com/SAIDHEERAJPAKA/Pulse-and-Profit-Data-Profiling-and-DQA-Analysis/refs/heads/main/healthcare_dataset.csv)** - The original, unedited dataset downloaded from Kaggle.
 *   🧹 **[Transformed Data (Transformed_Data.pbix)](Transformed_Data.pbix)** - The cleaned, modeled dataset and dashboard (Power BI file).
   
