@@ -9,7 +9,7 @@ The complete data profiling report, business requirements, and quality assessmen
 
 👉 **[Phase 4: Dashboard Explanation](https://azure2768.atlassian.net/wiki/x/AQAb)**
 
-👉 **[Phase 5: Insights & Recommendations]()**
+👉 **[Phase 5: Insights & Recommendations](https://azure2768.atlassian.net/wiki/x/AQAi)**
 
 ## 📊 Project Overview
 - **Role:** Business Analyst
