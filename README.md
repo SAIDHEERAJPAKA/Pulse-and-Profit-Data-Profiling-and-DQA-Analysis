@@ -7,7 +7,7 @@ The complete data profiling report, business requirements, and quality assessmen
 
 👉 **[Phase 3: Data Cleaning & Transformation Report on Confluence](https://github.com/SAIDHEERAJPAKA/Pulse-and-Profit-Data-Profiling-and-DQA-Analysis/blob/main/Phase3.pdf)**
 
-👉 **[Phase 4: Dashboard Explanation](https://azure2768.atlassian.net/wiki/x/AQAb)**
+👉 **[Phase 4: Dashboard Explanation](https://github.com/SAIDHEERAJPAKA/Pulse-and-Profit-Data-Profiling-and-DQA-Analysis/blob/main/Phase3.pdf)**
 
 👉 **[Phase 5: Insights & Recommendations](https://azure2768.atlassian.net/wiki/x/AQAi)**
 
