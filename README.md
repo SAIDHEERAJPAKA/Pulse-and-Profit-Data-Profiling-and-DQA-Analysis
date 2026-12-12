@@ -9,7 +9,7 @@ The complete data profiling report, business requirements, and quality assessmen
 
 👉 **[Phase 4: Dashboard Explanation](https://github.com/SAIDHEERAJPAKA/Pulse-and-Profit-Data-Profiling-and-DQA-Analysis/blob/main/Phase3.pdf)**
 
-👉 **[Phase 5: Insights & Recommendations](https://azure2768.atlassian.net/wiki/x/AQAi)**
+👉 **[Phase 5: Insights & Recommendations](https://github.com/SAIDHEERAJPAKA/Pulse-and-Profit-Data-Profiling-and-DQA-Analysis/blob/main/phase5.pdf)**
 
 ## 📊 Project Overview
 - **Role:** Business Analyst
